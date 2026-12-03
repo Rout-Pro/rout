@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="abyss">#05070D</color>
+    <color name="abyss_deep">#030409</color>
+    <color name="glass_white">#FFFFFF</color>
+    <color name="aurora_blue">#38BDF8</color>
+    <color name="aurora_cyan">#22D3EE</color>
+    <color name="aurora_violet">#8B5CF6</color>
+    <color name="aurora_pink">#EC4899</color>
+    <color name="aurora_teal">#2DD4BF</color>
+    <color name="aurora_green">#4ADE80</color>
+    <color name="aurora_amber">#FBBF24</color>
+    <color name="text_primary">#F2F5FA</color>
+    <color name="text_secondary">#9AA7BD</color>
+    <color name="text_muted">#64748B</color>
+    <color name="danger">#F43F5E</color>
+</resources>
