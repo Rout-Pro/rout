@@ -51,7 +51,7 @@ import androidx.lifecycle.ViewModelProvider
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.gyan.rout.ui.RoutViewModel
 import com.gyan.rout.ui.components.AuroraBackground
-import com.gyan.rout.ui.components.GlassFillStrong
+import com.gyan.rout.ui.theme.GlassFillStrong
 import com.gyan.rout.ui.screens.ChatScreen
 import com.gyan.rout.ui.screens.ChatsScreen
 import com.gyan.rout.ui.screens.ModelsScreen
