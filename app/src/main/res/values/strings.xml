@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Rout</string>
+    <string name="app_tagline">Your AI, your way</string>
+    <string name="powered_by_gyan">Powered by Gyan</string>
+
+    <!-- Tabs -->
+    <string name="nav_chats">Chats</string>
+    <string name="nav_models">Models</string>
+    <string name="nav_pals">Pals</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Chats list -->
+    <string name="chats_title">Chats</string>
+    <string name="chats_new">New chat</string>
+    <string name="chats_empty">No chats yet</string>
+    <string name="chats_empty_body">Tap “New chat” and ask Rout anything.</string>
+    <string name="chat_delete">Delete chat</string>
+    <string name="chat_no_messages">No messages yet</string>
+
+    <!-- Chat screen -->
+    <string name="chat_ask_hint">Ask Rout anything…</string>
+    <string name="chat_send">Send</string>
+    <string name="chat_copy">Copy</string>
+    <string name="chat_copied">Copied</string>
+    <string name="chat_regenerate">Regenerate</string>
+    <string name="chat_thinking">Rout is thinking…</string>
+    <string name="chat_new_title">New chat</string>
+    <string name="chat_greeting">Hi %1$s — I\'m Rout.\nHow can I help you today?</string>
+    <string name="chat_greeting_no_name">Hi — I\'m Rout.\nHow can I help you today?</string>
+
+    <!-- Models -->
+    <string name="models_title">Models</string>
+    <string name="models_subtitle">Pick the brain for your next chat. Each R-Series model has its own style.</string>
+    <string name="models_active">Active</string>
+    <string name="models_default">Default</string>
+
+    <!-- Pals -->
+    <string name="pals_title">Pals</string>
+    <string name="pals_subtitle">Personas that give Rout a personality. Pick one for new chats — or make your own.</string>
+    <string name="pals_active">Active Pal</string>
+    <string name="pals_none">No Pal — plain Rout</string>
+    <string name="pals_create">Create a Pal</string>
+    <string name="pals_name_hint">Pal name — e.g. Gym Coach</string>
+    <string name="pals_personality_hint">Personality — e.g. A strict but friendly gym coach who replies in short Hinglish lines.</string>
+    <string name="pals_save">Save Pal</string>
+    <string name="pals_delete">Delete Pal</string>
+    <string name="pals_custom">Custom</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_name">Your name</string>
+    <string name="settings_name_hint">e.g. Gyan</string>
+    <string name="settings_name_body">Rout greets you with this name.</string>
+    <string name="settings_default_model">Default model</string>
+    <string name="settings_default_model_body">Used for every new chat.</string>
+    <string name="settings_clear_chats">Clear all chats</string>
+    <string name="settings_clear_chats_body">Deletes every saved chat on this device. This cannot be undone.</string>
+    <string name="settings_clear_confirm">Delete all chats?</string>
+    <string name="settings_clear_confirm_body">All %1$d chat(s) will be permanently deleted from this device.</string>
+    <string name="settings_about">About Rout</string>
+    <string name="settings_about_body">Rout %1$s · com.gyan.rout\n\nChat runs through the free Pollinations text API (demo provider, no API key needed). Your chats are stored only on this device — no account, no cloud sync.</string>
+
+    <!-- Misc -->
+    <string name="cancel">Cancel</string>
+    <string name="close">Close</string>
+    <string name="delete">Delete</string>
+    <string name="save">Save</string>
+    <string name="just_now">Just now</string>
+</resources>
