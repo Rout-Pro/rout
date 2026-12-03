@@ -62,8 +62,8 @@ import com.gyan.rout.data.palById
 import com.gyan.rout.data.routModelById
 import com.gyan.rout.ui.RoutUiState
 import com.gyan.rout.ui.components.GlassCard
-import com.gyan.rout.ui.components.GlassFill
-import com.gyan.rout.ui.components.GlassFillUser
+import com.gyan.rout.ui.theme.GlassFill
+import com.gyan.rout.ui.theme.GlassFillUser
 import com.gyan.rout.ui.components.GlassPill
 import com.gyan.rout.ui.components.TypingDots
 import com.gyan.rout.ui.theme.AuroraCyan
